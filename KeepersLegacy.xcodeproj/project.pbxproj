@@ -1,0 +1,470 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		725FAEED2EE8386600A36E06 /* KeepersLegacyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725FAEEB2EE8386600A36E06 /* KeepersLegacyApp.swift */; };
+		725FAEEE2EE8386600A36E06 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 725FAEEA2EE8386600A36E06 /* Assets.xcassets */; };
+		725FAEF92EE838C900A36E06 /* KLLaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725FAEF62EE838C900A36E06 /* KLLaunchView.swift */; };
+		725FAEFA2EE838C900A36E06 /* KLHomeWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725FAEF42EE838C900A36E06 /* KLHomeWebView.swift */; };
+		725FAEFB2EE838C900A36E06 /* View+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725FAEF02EE838C900A36E06 /* View+Extensions.swift */; };
+		725FAEFC2EE838C900A36E06 /* Color+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725FAEF12EE838C900A36E06 /* Color+Extensions.swift */; };
+		725FAEFD2EE838C900A36E06 /* ShapeStyle+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725FAEF22EE838C900A36E06 /* ShapeStyle+Extensions.swift */; };
+		9C99026E03D6E2D61C7644AE /* Pods_KeepersLegacy.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8640EE88D47E43309A52D811 /* Pods_KeepersLegacy.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0CF78B27E561F4EBF1331BA9 /* Pods-KeepersLegacy.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KeepersLegacy.debug.xcconfig"; path = "Target Support Files/Pods-KeepersLegacy/Pods-KeepersLegacy.debug.xcconfig"; sourceTree = "<group>"; };
+		4455D4D286853D64945529A6 /* Pods-KeepersLegacy.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KeepersLegacy.release.xcconfig"; path = "Target Support Files/Pods-KeepersLegacy/Pods-KeepersLegacy.release.xcconfig"; sourceTree = "<group>"; };
+		725FAEDB2EE8384600A36E06 /* KeepersLegacy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KeepersLegacy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		725FAEEA2EE8386600A36E06 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		725FAEEB2EE8386600A36E06 /* KeepersLegacyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepersLegacyApp.swift; sourceTree = "<group>"; };
+		725FAEF02EE838C900A36E06 /* View+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Extensions.swift"; sourceTree = "<group>"; };
+		725FAEF12EE838C900A36E06 /* Color+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Extensions.swift"; sourceTree = "<group>"; };
+		725FAEF22EE838C900A36E06 /* ShapeStyle+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ShapeStyle+Extensions.swift"; sourceTree = "<group>"; };
+		725FAEF42EE838C900A36E06 /* KLHomeWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KLHomeWebView.swift; sourceTree = "<group>"; };
+		725FAEF62EE838C900A36E06 /* KLLaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KLLaunchView.swift; sourceTree = "<group>"; };
+		725FAEFE2EE8395300A36E06 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8640EE88D47E43309A52D811 /* Pods_KeepersLegacy.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_KeepersLegacy.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		725FAED82EE8384600A36E06 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C99026E03D6E2D61C7644AE /* Pods_KeepersLegacy.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		316CF3E9FCD8CE6BA431A86D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8640EE88D47E43309A52D811 /* Pods_KeepersLegacy.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		725FAED22EE8384600A36E06 = {
+			isa = PBXGroup;
+			children = (
+				725FAEEC2EE8386600A36E06 /* KeepersLegacy */,
+				725FAEDC2EE8384600A36E06 /* Products */,
+				85F169841DE034977A36E7A0 /* Pods */,
+				316CF3E9FCD8CE6BA431A86D /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		725FAEDC2EE8384600A36E06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				725FAEDB2EE8384600A36E06 /* KeepersLegacy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		725FAEEC2EE8386600A36E06 /* KeepersLegacy */ = {
+			isa = PBXGroup;
+			children = (
+				725FAEFE2EE8395300A36E06 /* Info.plist */,
+				725FAEF32EE838C900A36E06 /* Extensions */,
+				725FAEF82EE838C900A36E06 /* Screens */,
+				725FAEEF2EE8386800A36E06 /* App */,
+				725FAEEA2EE8386600A36E06 /* Assets.xcassets */,
+			);
+			path = KeepersLegacy;
+			sourceTree = "<group>";
+		};
+		725FAEEF2EE8386800A36E06 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				725FAEEB2EE8386600A36E06 /* KeepersLegacyApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		725FAEF32EE838C900A36E06 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				725FAEF02EE838C900A36E06 /* View+Extensions.swift */,
+				725FAEF12EE838C900A36E06 /* Color+Extensions.swift */,
+				725FAEF22EE838C900A36E06 /* ShapeStyle+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		725FAEF52EE838C900A36E06 /* HomeWebScreen */ = {
+			isa = PBXGroup;
+			children = (
+				725FAEF42EE838C900A36E06 /* KLHomeWebView.swift */,
+			);
+			path = HomeWebScreen;
+			sourceTree = "<group>";
+		};
+		725FAEF72EE838C900A36E06 /* LaunchScreen */ = {
+			isa = PBXGroup;
+			children = (
+				725FAEF62EE838C900A36E06 /* KLLaunchView.swift */,
+			);
+			path = LaunchScreen;
+			sourceTree = "<group>";
+		};
+		725FAEF82EE838C900A36E06 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				725FAEF52EE838C900A36E06 /* HomeWebScreen */,
+				725FAEF72EE838C900A36E06 /* LaunchScreen */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		85F169841DE034977A36E7A0 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				0CF78B27E561F4EBF1331BA9 /* Pods-KeepersLegacy.debug.xcconfig */,
+				4455D4D286853D64945529A6 /* Pods-KeepersLegacy.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		725FAEDA2EE8384600A36E06 /* KeepersLegacy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 725FAEE72EE8384700A36E06 /* Build configuration list for PBXNativeTarget "KeepersLegacy" */;
+			buildPhases = (
+				48E61BA79276D8BDD4126B97 /* [CP] Check Pods Manifest.lock */,
+				725FAED72EE8384600A36E06 /* Sources */,
+				725FAED82EE8384600A36E06 /* Frameworks */,
+				725FAED92EE8384600A36E06 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KeepersLegacy;
+			productName = KeepersLegacy;
+			productReference = 725FAEDB2EE8384600A36E06 /* KeepersLegacy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		725FAED32EE8384600A36E06 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					725FAEDA2EE8384600A36E06 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 725FAED62EE8384600A36E06 /* Build configuration list for PBXProject "KeepersLegacy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 725FAED22EE8384600A36E06;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 55;
+			productRefGroup = 725FAEDC2EE8384600A36E06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				725FAEDA2EE8384600A36E06 /* KeepersLegacy */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		725FAED92EE8384600A36E06 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				725FAEEE2EE8386600A36E06 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		48E61BA79276D8BDD4126B97 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-KeepersLegacy-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		725FAED72EE8384600A36E06 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				725FAEED2EE8386600A36E06 /* KeepersLegacyApp.swift in Sources */,
+				725FAEF92EE838C900A36E06 /* KLLaunchView.swift in Sources */,
+				725FAEFA2EE838C900A36E06 /* KLHomeWebView.swift in Sources */,
+				725FAEFB2EE838C900A36E06 /* View+Extensions.swift in Sources */,
+				725FAEFC2EE838C900A36E06 /* Color+Extensions.swift in Sources */,
+				725FAEFD2EE838C900A36E06 /* ShapeStyle+Extensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		725FAEE52EE8384700A36E06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 99Y7AUQG6Y;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		725FAEE62EE8384700A36E06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 99Y7AUQG6Y;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		725FAEE82EE8384700A36E06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0CF78B27E561F4EBF1331BA9 /* Pods-KeepersLegacy.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 99Y7AUQG6Y;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = KeepersLegacy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Keepers Legacy";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lipyaninaproj.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				XROS_DEPLOYMENT_TARGET = 2.4;
+			};
+			name = Debug;
+		};
+		725FAEE92EE8384700A36E06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4455D4D286853D64945529A6 /* Pods-KeepersLegacy.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 99Y7AUQG6Y;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = KeepersLegacy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Keepers Legacy";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lipyaninaproj.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				XROS_DEPLOYMENT_TARGET = 2.4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		725FAED62EE8384600A36E06 /* Build configuration list for PBXProject "KeepersLegacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				725FAEE52EE8384700A36E06 /* Debug */,
+				725FAEE62EE8384700A36E06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		725FAEE72EE8384700A36E06 /* Build configuration list for PBXNativeTarget "KeepersLegacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				725FAEE82EE8384700A36E06 /* Debug */,
+				725FAEE92EE8384700A36E06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 725FAED32EE8384600A36E06 /* Project object */;
+}
