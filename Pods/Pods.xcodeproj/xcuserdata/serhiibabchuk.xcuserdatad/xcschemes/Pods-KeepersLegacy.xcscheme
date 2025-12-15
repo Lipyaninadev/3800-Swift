@@ -15,7 +15,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "E837423F053EA90558F65906E797B687"
-               BuildableName = "Pods_KeepersLegacy.framework"
+               BuildableName = "libPods-KeepersLegacy.a"
                BlueprintName = "Pods-KeepersLegacy"
                ReferencedContainer = "container:Pods.xcodeproj">
             </BuildableReference>

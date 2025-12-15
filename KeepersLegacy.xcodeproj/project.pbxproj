@@ -3,10 +3,21 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 55;
+	objectVersion = 63;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		35CB4FB2E2249696DF31027B /* libPods-KeepersLegacy.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 93F0BCD5468A3CAADDB280B6 /* libPods-KeepersLegacy.a */; };
+		72433F932EF049F500EC19BD /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72433F912EF049F500EC19BD /* AppDelegate.swift */; };
+		72433F942EF049F500EC19BD /* AppEntryPoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72433F922EF049F500EC19BD /* AppEntryPoint.swift */; };
+		72433F962EF04A2300EC19BD /* TextScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72433F952EF04A2300EC19BD /* TextScreen.swift */; };
+		72433F9F2EF04A7300EC19BD /* index.html in Resources */ = {isa = PBXBuildFile; fileRef = 72433F972EF04A7300EC19BD /* index.html */; };
+		72433FA02EF04A7300EC19BD /* WebSheetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72433F9B2EF04A7300EC19BD /* WebSheetViewController.swift */; };
+		72433FA12EF04A7300EC19BD /* WebViewContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72433F992EF04A7300EC19BD /* WebViewContainer.swift */; };
+		72433FA22EF04A7300EC19BD /* UserAgentBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72433F982EF04A7300EC19BD /* UserAgentBuilder.swift */; };
+		72433FA42EF04A7300EC19BD /* WebViewCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72433F9A2EF04A7300EC19BD /* WebViewCoordinator.swift */; };
+		72433FA72EF04A8E00EC19BD /* PrivacyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72433FA52EF04A8E00EC19BD /* PrivacyView.swift */; };
+		72433FA92EF04B7700EC19BD /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 72433FA82EF04B7700EC19BD /* GoogleService-Info.plist */; };
 		725FAEED2EE8386600A36E06 /* KeepersLegacyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725FAEEB2EE8386600A36E06 /* KeepersLegacyApp.swift */; };
 		725FAEEE2EE8386600A36E06 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 725FAEEA2EE8386600A36E06 /* Assets.xcassets */; };
 		725FAEF92EE838C900A36E06 /* KLLaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725FAEF62EE838C900A36E06 /* KLLaunchView.swift */; };
@@ -14,12 +25,22 @@
 		725FAEFB2EE838C900A36E06 /* View+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725FAEF02EE838C900A36E06 /* View+Extensions.swift */; };
 		725FAEFC2EE838C900A36E06 /* Color+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725FAEF12EE838C900A36E06 /* Color+Extensions.swift */; };
 		725FAEFD2EE838C900A36E06 /* ShapeStyle+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725FAEF22EE838C900A36E06 /* ShapeStyle+Extensions.swift */; };
-		9C99026E03D6E2D61C7644AE /* Pods_KeepersLegacy.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8640EE88D47E43309A52D811 /* Pods_KeepersLegacy.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		0CF78B27E561F4EBF1331BA9 /* Pods-KeepersLegacy.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KeepersLegacy.debug.xcconfig"; path = "Target Support Files/Pods-KeepersLegacy/Pods-KeepersLegacy.debug.xcconfig"; sourceTree = "<group>"; };
 		4455D4D286853D64945529A6 /* Pods-KeepersLegacy.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KeepersLegacy.release.xcconfig"; path = "Target Support Files/Pods-KeepersLegacy/Pods-KeepersLegacy.release.xcconfig"; sourceTree = "<group>"; };
+		72433F912EF049F500EC19BD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		72433F922EF049F500EC19BD /* AppEntryPoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEntryPoint.swift; sourceTree = "<group>"; };
+		72433F952EF04A2300EC19BD /* TextScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextScreen.swift; sourceTree = "<group>"; };
+		72433F972EF04A7300EC19BD /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
+		72433F982EF04A7300EC19BD /* UserAgentBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserAgentBuilder.swift; sourceTree = "<group>"; };
+		72433F992EF04A7300EC19BD /* WebViewContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewContainer.swift; sourceTree = "<group>"; };
+		72433F9A2EF04A7300EC19BD /* WebViewCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewCoordinator.swift; sourceTree = "<group>"; };
+		72433F9B2EF04A7300EC19BD /* WebSheetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSheetViewController.swift; sourceTree = "<group>"; };
+		72433FA52EF04A8E00EC19BD /* PrivacyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyView.swift; sourceTree = "<group>"; };
+		72433FA82EF04B7700EC19BD /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		72433FAA2EF04CC400EC19BD /* KeepersLegacy.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KeepersLegacy.entitlements; sourceTree = "<group>"; };
 		725FAEDB2EE8384600A36E06 /* KeepersLegacy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KeepersLegacy.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		725FAEEA2EE8386600A36E06 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		725FAEEB2EE8386600A36E06 /* KeepersLegacyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepersLegacyApp.swift; sourceTree = "<group>"; };
@@ -29,7 +50,7 @@
 		725FAEF42EE838C900A36E06 /* KLHomeWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KLHomeWebView.swift; sourceTree = "<group>"; };
 		725FAEF62EE838C900A36E06 /* KLLaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KLLaunchView.swift; sourceTree = "<group>"; };
 		725FAEFE2EE8395300A36E06 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		8640EE88D47E43309A52D811 /* Pods_KeepersLegacy.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_KeepersLegacy.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		93F0BCD5468A3CAADDB280B6 /* libPods-KeepersLegacy.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-KeepersLegacy.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -37,7 +58,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9C99026E03D6E2D61C7644AE /* Pods_KeepersLegacy.framework in Frameworks */,
+				35CB4FB2E2249696DF31027B /* libPods-KeepersLegacy.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -47,9 +68,29 @@
 		316CF3E9FCD8CE6BA431A86D /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				8640EE88D47E43309A52D811 /* Pods_KeepersLegacy.framework */,
+				93F0BCD5468A3CAADDB280B6 /* libPods-KeepersLegacy.a */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		72433F9C2EF04A7300EC19BD /* Web */ = {
+			isa = PBXGroup;
+			children = (
+				72433F972EF04A7300EC19BD /* index.html */,
+				72433F982EF04A7300EC19BD /* UserAgentBuilder.swift */,
+				72433F992EF04A7300EC19BD /* WebViewContainer.swift */,
+				72433F9A2EF04A7300EC19BD /* WebViewCoordinator.swift */,
+				72433F9B2EF04A7300EC19BD /* WebSheetViewController.swift */,
+			);
+			path = Web;
+			sourceTree = "<group>";
+		};
+		72433FA62EF04A8E00EC19BD /* PrivacyScreen */ = {
+			isa = PBXGroup;
+			children = (
+				72433FA52EF04A8E00EC19BD /* PrivacyView.swift */,
+			);
+			path = PrivacyScreen;
 			sourceTree = "<group>";
 		};
 		725FAED22EE8384600A36E06 = {
@@ -73,6 +114,8 @@
 		725FAEEC2EE8386600A36E06 /* KeepersLegacy */ = {
 			isa = PBXGroup;
 			children = (
+				72433FAA2EF04CC400EC19BD /* KeepersLegacy.entitlements */,
+				72433FA82EF04B7700EC19BD /* GoogleService-Info.plist */,
 				725FAEFE2EE8395300A36E06 /* Info.plist */,
 				725FAEF32EE838C900A36E06 /* Extensions */,
 				725FAEF82EE838C900A36E06 /* Screens */,
@@ -86,6 +129,8 @@
 			isa = PBXGroup;
 			children = (
 				725FAEEB2EE8386600A36E06 /* KeepersLegacyApp.swift */,
+				72433F912EF049F500EC19BD /* AppDelegate.swift */,
+				72433F922EF049F500EC19BD /* AppEntryPoint.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -93,6 +138,7 @@
 		725FAEF32EE838C900A36E06 /* Extensions */ = {
 			isa = PBXGroup;
 			children = (
+				72433F952EF04A2300EC19BD /* TextScreen.swift */,
 				725FAEF02EE838C900A36E06 /* View+Extensions.swift */,
 				725FAEF12EE838C900A36E06 /* Color+Extensions.swift */,
 				725FAEF22EE838C900A36E06 /* ShapeStyle+Extensions.swift */,
@@ -119,6 +165,8 @@
 		725FAEF82EE838C900A36E06 /* Screens */ = {
 			isa = PBXGroup;
 			children = (
+				72433FA62EF04A8E00EC19BD /* PrivacyScreen */,
+				72433F9C2EF04A7300EC19BD /* Web */,
 				725FAEF52EE838C900A36E06 /* HomeWebScreen */,
 				725FAEF72EE838C900A36E06 /* LaunchScreen */,
 			);
@@ -131,7 +179,6 @@
 				0CF78B27E561F4EBF1331BA9 /* Pods-KeepersLegacy.debug.xcconfig */,
 				4455D4D286853D64945529A6 /* Pods-KeepersLegacy.release.xcconfig */,
 			);
-			name = Pods;
 			path = Pods;
 			sourceTree = "<group>";
 		};
@@ -146,6 +193,7 @@
 				725FAED72EE8384600A36E06 /* Sources */,
 				725FAED82EE8384600A36E06 /* Frameworks */,
 				725FAED92EE8384600A36E06 /* Resources */,
+				60D01E25FD1866A48DFF94FE /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -172,6 +220,7 @@
 				};
 			};
 			buildConfigurationList = 725FAED62EE8384600A36E06 /* Build configuration list for PBXProject "KeepersLegacy" */;
+			compatibilityVersion = "Xcode 13.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -180,7 +229,6 @@
 			);
 			mainGroup = 725FAED22EE8384600A36E06;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 55;
 			productRefGroup = 725FAEDC2EE8384600A36E06 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -195,7 +243,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				72433FA92EF04B7700EC19BD /* GoogleService-Info.plist in Resources */,
 				725FAEEE2EE8386600A36E06 /* Assets.xcassets in Resources */,
+				72433F9F2EF04A7300EC19BD /* index.html in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -224,6 +274,27 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
+		60D01E25FD1866A48DFF94FE /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-KeepersLegacy/Pods-KeepersLegacy-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-KeepersLegacy/Pods-KeepersLegacy-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-KeepersLegacy/Pods-KeepersLegacy-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -232,11 +303,19 @@
 			buildActionMask = 2147483647;
 			files = (
 				725FAEED2EE8386600A36E06 /* KeepersLegacyApp.swift in Sources */,
+				72433F962EF04A2300EC19BD /* TextScreen.swift in Sources */,
 				725FAEF92EE838C900A36E06 /* KLLaunchView.swift in Sources */,
 				725FAEFA2EE838C900A36E06 /* KLHomeWebView.swift in Sources */,
 				725FAEFB2EE838C900A36E06 /* View+Extensions.swift in Sources */,
+				72433FA72EF04A8E00EC19BD /* PrivacyView.swift in Sources */,
 				725FAEFC2EE838C900A36E06 /* Color+Extensions.swift in Sources */,
+				72433F932EF049F500EC19BD /* AppDelegate.swift in Sources */,
+				72433F942EF049F500EC19BD /* AppEntryPoint.swift in Sources */,
 				725FAEFD2EE838C900A36E06 /* ShapeStyle+Extensions.swift in Sources */,
+				72433FA02EF04A7300EC19BD /* WebSheetViewController.swift in Sources */,
+				72433FA12EF04A7300EC19BD /* WebViewContainer.swift in Sources */,
+				72433FA22EF04A7300EC19BD /* UserAgentBuilder.swift in Sources */,
+				72433FA42EF04A7300EC19BD /* WebViewCoordinator.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -365,14 +444,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KeepersLegacy/KeepersLegacy.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = 99Y7AUQG6Y;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = KeepersLegacy/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Keepers Legacy";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to take a profile photo for your account.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need access to your microphone to allow voice input";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need access to your photo library to take a profile photo for your account.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -387,7 +471,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.4;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.lipyaninaproj.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -407,14 +491,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KeepersLegacy/KeepersLegacy.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = 99Y7AUQG6Y;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = KeepersLegacy/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Keepers Legacy";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to take a profile photo for your account.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need access to your microphone to allow voice input";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need access to your photo library to take a profile photo for your account.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -429,7 +518,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.4;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.lipyaninaproj.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
